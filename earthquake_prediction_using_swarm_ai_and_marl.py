@@ -9,9 +9,7 @@ Original file is located at
 # **Earthquake Prediction using Swarm AI and MARL**
 """
 
-!git init
 
-!git config --global init.defaultBranch main
 
 # Step 1: Install Required Packages
 !pip install pettingzoo supersuit
